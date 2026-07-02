@@ -2,7 +2,11 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    
+}
+.offwhitebg{
     background-color:#f7f5f2;
+    padding-bottom: 100px;;
 }
 nav{
     display: flex;
@@ -10,14 +14,16 @@ nav{
     align-items: center;
     width: 100%;   
     padding: 10px 20px;
-    color:#C0BBB4;
-    background-color: #ffffff;
+    
+    background-color:white;
 }
 .left-nav,right-nav {
     display:flex;
     align-items: center;
     gap: 20px;
-    background-color: #ffffff;
+    background-color: white;
+
+    
 }
 .left-nav{
     margin-right:150px;
@@ -32,35 +38,40 @@ nav{
 .logo img{
     width: 40px;
     height: 40px;
+    background-color: white;
 }
+
 a{
     text-decoration: none;
     color: black;
+    background-color: white;
 
 }
 .get-started-button{
     background-color: #3984FF;
     color: white;
     border-radius:8px;
-    padding: 10px 18px
+    padding: 10px 18px;
+    border-style: none;
 
 }
 .left-nav-list{
     display: flex;
     list-style: none;
     gap: 20px;
-
+    
 }
 
 .right-nav{
     display:flex;
-    align-items: center;
+    
+    
 }
 .right-nav-list{
     display: flex;
     list-style: none;
     gap: 20px;
-
+    align-items: center;
 }
 .hero{
     display:flex;
@@ -68,6 +79,7 @@ a{
     padding-left: 100px;
     padding-right: 100px;
     gap: 120px;
+    
 }
 .hero-text{
     display: flex;
@@ -75,17 +87,185 @@ a{
     gap: 20px;
     font-size: 400;
     font-family: Arial;
+    
 }
 .hero-image{
     width: 55%;
+    
 }
 .hero-image img{
     width: 100%;
     height: auto;
+   
 }
-#action-btn{
+#action-btn-blue{
     background-color: #3984FF;
     color: white;
-    border-radius:8px;
-    padding: 20px 18px
+    border-radius:12px;
+    padding: 20px 18px;
+    border-style: none;
+}
+ul{
+    background-color: white;
+}
+li{
+    background-color: white;
+}
+.secondpage{
+    background-color: #f7f5f2;
+    text-align: center;
+    font-size: 1em;
+}
+
+:root{
+    --gap: 3rem;
+    --duration:20s;
+}
+.partner-logo-group{
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    gap: var(--gap);
+    padding: 20px 0;
+    background: transparent;
+}
+.partner-logos{
+    display: flex;
+    justify-content: space-around;
+    flex-shrink: 0;
+    align-items: center;
+    gap: var(--gap);
+    min-width: 100%;
+    animation: scroll var(--duration) linear infinite;
+}
+.partner-logo-group:hover .partner-logos{
+    animation-play-state: paused;
+}
+@keyframes scroll{
+    0%{
+        transform: translateX(0%);
+    }
+    100%{
+        transform: translateX(calc(-100% - var(--gap)));
+    }
+}
+.partner-logos img{
+    max-width: 120px;
+    height: auto;
+    object-fit: contain;
+    filter: grayscale(100%);
+    opacity: 0.7;
+    transition: all 0.3s ease;
+}
+.partner-logos img:hover{
+    filter: grayscale(0%);
+    opacity: 1;
+}
+.findit{
+    text-align: center;
+}
+.feature-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px; 
+            background-color: #f8f7f5;
+            color: #7b7369;
+            padding: 6px 10px;
+            border-radius: 9999px; 
+            border: none;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+.core-feature{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 80px;
+    gap:10px;
+    align-content: space-between;
+}
+.paraneedscenter{
+    text-align:center;
+    color: grey;
+}
+#action-btn{
+    color: black;
+    background-color:transparent;
+    border-radius: 12px;
+    border-style: solid 1px;
+    border-color: black;
+    padding:15px;
+}
+.video-sect{
+    position: relative; 
+    align-items: center;
+    justify-content:center;
+    width: 100%;       
+    max-width: 600px;
+    padding-left: 200px;
+    padding-bottom: 250px;
+}
+#fashion{
+    height: 400px;
+    padding-left: 100px;
+    width: auto;
+    
+}
+.hero-video{
+  position: absolute;
+  top: 20%;   
+  left: 110%;  
+  width: 70%;
+  height: auto;     
+  z-index: 10;  
+  background-color: transparent;
+}
+.hero-moto-video{
+  position: absolute;
+  top: 10%;   
+  left: 58%;  
+  width: 80%;
+  height: auto;     
+  z-index: 10;  
+  background-color: transparent;
+}
+.hero-pc-video{
+  position: absolute;
+  top: 10%;   
+  left: 100%;  
+  width: 80%;
+  height: auto;     
+  z-index: 10;  
+  background-color: transparent;
+}
+
+#motogp{
+    height: 400px;
+    padding-left: 500px;
+    width: auto;
+}
+#handsonpc{
+     height: 400px;
+    padding-left: 100px;
+    width: auto;
+}
+.learnandtry{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+.learnandtry a{
+    text-decoration: underline;
+}
+.blackbg{
+    background-color: black;
+    color: white;
+}
+.blackspot h2{
+    color: white;
 }
